@@ -120,6 +120,9 @@
   ansible.builtin.template:
     src: "logrotate/lodestar"
     dest: "/etc/logrotate.d/lodestar"
+    owner: root
+    group: root
+    mode: "0644"
   become: true
 
 - name: install | Create docker-compose.yml file
