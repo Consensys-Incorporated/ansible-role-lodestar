@@ -1,11 +1,12 @@
 ---
 galaxy_info:
   author: Consensys
+  namespace: consensys
   role_name: lodestar
   description: lodestar is an open-source ethereum 2 client
   company: Consensys
   license: license (Apache)
-  min_ansible_version: 2.18
+  min_ansible_version: "2.18"
   platforms:
     - name: Ubuntu
       versions:
@@ -13,8 +14,7 @@ galaxy_info:
         - noble
     - name: Fedora
       versions:
-        - "44"
-        - "43"
+        - all
   galaxy_tags:
     - lodestar
     - blockchain
